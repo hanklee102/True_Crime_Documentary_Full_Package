@@ -1,0 +1,52 @@
+{
+  "project-timeline-protection": {
+    "enabled": true,
+    "PreToolUse": [
+      {
+        "matcher": "write_to_file|replace_file_content",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python scripts/hooks/pre_tool_guard.py --target file_write",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  },
+  "paula-zahn-download-guard": {
+    "enabled": true,
+    "PreToolUse": [
+      {
+        "matcher": "run_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python scripts/hooks/pre_tool_guard.py --target command_exec",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  },
+  "adversarial-audit-post-invocation": {
+    "enabled": true,
+    "PostInvocation": [
+      {
+        "type": "command",
+        "command": "python scripts/hooks/post_invocation_audit.py",
+        "timeout": 20
+      }
+    ]
+  },
+  "batch-and-ticket-stop-guard": {
+    "enabled": true,
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python scripts/hooks/stop_batch_guard.py",
+        "timeout": 20
+      }
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "$schema": "https://antigravity.google.com/schemas/automation_schedules.v2.json",
+  "version": "2.0.0",
+  "schedules": [
+    {
+      "id": "night_shift_harvest_and_preprocess",
+      "display_name": "Night-Shift Harvesting & Preprocessing Daemon",
+      "description": "Executes heavy network harvesting, Cold Open video clip extraction, UVR5 vocal/music separation, and legal case dossier compilation for all pending episodes.",
+      "builtin": "schedule",
+      "cron": "0 1 * * *",
+      "timezone": "Asia/Ho_Chi_Minh",
+      "args": [
+        "CRON_TZ=Asia/Ho_Chi_Minh 0 1 * * *",
+        "agentapi",
+        "new-conversation",
+        "--",
+        "Run python -m core.automation.batch_runner --shift night --concurrency 2"
+      ],
+      "restart_policy": "always",
+      "agent_permissions": {
+        "workspace_uris": [
+          "file:///d:/True_Crime_Documentary_Full_Package"
+        ],
+        "access_grants": [
+          "run_command(python -m core.automation.batch_runner *)",
+          "run_command(scripts/extract_and_audit_cold_open.py *)",
+          "run_command(scripts/detect_and_remove_music_uvr5.py *)",
+          "run_command(scripts/build_and_verify_case_dossier.py *)"
+        ]
+      }
+    },
+    {
+      "id": "morning_shift_assembly_and_audit",
+      "display_name": "Morning-Shift Composition & Audit Daemon",
+      "description": "Assembles 4-layer CapCut drafts, executes 8-Gate adversarial audit with binary veto, handles remediation tickets, generates contact sheets, and builds YouTube competitor packaging.",
+      "builtin": "schedule",
+      "cron": "0 6 * * *",
+      "timezone": "Asia/Ho_Chi_Minh",
+      "args": [
+        "CRON_TZ=Asia/Ho_Chi_Minh 0 6 * * *",
+        "agentapi",
+        "new-conversation",
+        "--",
+        "Run python -m core.automation.batch_runner --shift morning --auto-remediate"
+      ],
+      "restart_policy": "always",
+      "agent_permissions": {
+        "workspace_uris": [
+          "file:///d:/True_Crime_Documentary_Full_Package"
+        ],
+        "access_grants": [
+          "run_command(python -m core.automation.batch_runner *)",
+          "run_command(scripts/build_and_export_capcut_draft.py *)",
+          "run_command(scripts/audit_episode_adversarial.py *)"
+        ]
+      }
+    }
+  ]
+}

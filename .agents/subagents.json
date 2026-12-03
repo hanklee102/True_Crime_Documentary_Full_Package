@@ -1,0 +1,212 @@
+{
+  "$schema": "https://antigravity.google.com/schemas/subagents.v2.json",
+  "version": "2.0.0",
+  "workspace_default": {
+    "mode": "share",
+    "root_uri": "file:///d:/True_Crime_Documentary_Full_Package",
+    "lock_mechanism": "file_lock_with_pid",
+    "deduplication": "ntfs_hardlinks"
+  },
+  "subagents": [
+    {
+      "name": "CaseResearchService",
+      "display_name": "Subagent 1: Legal Dossier & Archival Photo Harvester",
+      "service_entrypoint": "core.services.case_research_service:CaseResearchService",
+      "description": "Extracts legal appellate facts, compiles case_dossier.json, harvests 28-33 authentic 1920x1080 case photos, verifies real human faces via YuNet (pHash > 10, 0% PIL text cards), and builds visual contact sheets.",
+      "capabilities": {
+        "agent_behavior": "AUTONOMOUS",
+        "budget_limits": {
+          "max_tool_calls": 80,
+          "max_duration_seconds": 1800
+        }
+      },
+      "tool_whitelist": [
+        "view_file",
+        "write_to_file",
+        "replace_file_content",
+        "list_dir",
+        "find_by_name",
+        "grep_search",
+        "run_command",
+        "search_web",
+        "read_url_content"
+      ],
+      "write_boundary": {
+        "allowed_path_patterns": [
+          "episodes/*/nan_nhan/*",
+          "episodes/*/hung_thu/*",
+          "episodes/*/boi_canh/*",
+          "episodes/*/chung_cu_phap_y/*",
+          "episodes/*/nhan_chung_dieu_tra/*",
+          "episodes/*/ho_so_tai_lieu/case_dossier.json*",
+          "episodes/*/thanh_pham_kiem_dinh/*_contact_sheet.jpg",
+          "episodes/*/thanh_pham_kiem_dinh/*_thumbnail_1280x720.jpg",
+          "assets/broll_cache/*"
+        ],
+        "forbidden_path_patterns": [
+          "CapCut_Drafts/**",
+          "Timelines/**",
+          "episodes/*/cold_open/**",
+          "episodes/*/video_xuat/**"
+        ]
+      },
+      "skills": [
+        "forensic-case-dossier-builder",
+        "forensic-portrait-hunter",
+        "forensic-portrait-enhancer",
+        "forensic-case-photo-harvester"
+      ]
+    },
+    {
+      "name": "AudioScriptService",
+      "display_name": "Subagent 2: Audio Harmonizer & Loudness Engineer",
+      "service_entrypoint": "core.services.audio_script_service:AudioScriptService",
+      "description": "Aligns Whisper transcripts, classifies 8 speaker roles, benchmarks stereo phase & EBU R128 loudness (-14.5 LUFS, TP <= -1.5 dBTP), indexes Stage 3 witness cutaway windows (2.0s-4.0s), and performs surgical UVR5 GPU music separation.",
+      "capabilities": {
+        "agent_behavior": "AUTONOMOUS",
+        "budget_limits": {
+          "max_tool_calls": 60,
+          "max_duration_seconds": 1200
+        }
+      },
+      "tool_whitelist": [
+        "view_file",
+        "write_to_file",
+        "replace_file_content",
+        "list_dir",
+        "run_command"
+      ],
+      "write_boundary": {
+        "allowed_path_patterns": [
+          "episodes/*/ho_so_tai_lieu/visual_script.json",
+          "episodes/*/ho_so_tai_lieu/witness_index.json",
+          "episodes/*/ho_so_tai_lieu/audio_mastering_report.json",
+          "assets/youtube_audio_library/vocal_stems_cache/*"
+        ],
+        "forbidden_path_patterns": [
+          "CapCut_Drafts/**",
+          "episodes/*/nan_nhan/**",
+          "episodes/*/hung_thu/**",
+          "episodes/*/cold_open/**"
+        ]
+      },
+      "skills": [
+        "forensic-audio-script-harmonizer",
+        "forensic-uvr5-music-copyright-cleaner"
+      ]
+    },
+    {
+      "name": "FootageMatchingService",
+      "display_name": "Subagent 3: Cold Open & Semantic B-Roll Matcher",
+      "service_entrypoint": "core.services.footage_matching_service:FootageMatchingService",
+      "description": "Extracts 22-33 authentic 1920x1080 Cold Open video clips (>= 2.45s, 0 loops, 4-tier active speaker veto, 0 quote banners), performs Action-Level Veto, disambiguates forensic polysemous nouns, and scores B-roll via 64-D multimodal concept projection.",
+      "capabilities": {
+        "agent_behavior": "AUTONOMOUS",
+        "budget_limits": {
+          "max_tool_calls": 100,
+          "max_duration_seconds": 2400
+        }
+      },
+      "tool_whitelist": [
+        "view_file",
+        "write_to_file",
+        "replace_file_content",
+        "list_dir",
+        "find_by_name",
+        "run_command"
+      ],
+      "write_boundary": {
+        "allowed_path_patterns": [
+          "episodes/*/cold_open/*",
+          "episodes/*/ho_so_tai_lieu/cold_open_manifest.json",
+          "episodes/*/ho_so_tai_lieu/footage_manifest.json",
+          "episodes/*/ho_so_tai_lieu/timeline_slots.json",
+          "episodes/*/ho_so_tai_lieu/visual_harmony_report.json"
+        ],
+        "forbidden_path_patterns": [
+          "CapCut_Drafts/**",
+          "episodes/*/nan_nhan/**",
+          "episodes/*/hung_thu/**"
+        ]
+      },
+      "skills": [
+        "forensic-cold-open-extractor",
+        "forensic-broll-footage-matcher",
+        "forensic-domain-visual-harmonizer",
+        "forensic-specialized-science-resolver"
+      ]
+    },
+    {
+      "name": "CapCutCompositionService",
+      "display_name": "Subagent 4: CapCut V4 Assembler & YouTube Packager",
+      "service_entrypoint": "core.services.capcut_composition_service:CapCutCompositionService",
+      "description": "Assembles 4-layer CapCut drafts (Tầng 1..4, v140.0.0 schema, alternating ~2.0%/s photo zoom, 0 separate audio tracks, 100% original brightness), synchronizes multi-timeline project files, renders 3-badge thumbnails, and generates high-CTR packaging.",
+      "capabilities": {
+        "agent_behavior": "AUTONOMOUS",
+        "budget_limits": {
+          "max_tool_calls": 60,
+          "max_duration_seconds": 1200
+        }
+      },
+      "tool_whitelist": [
+        "view_file",
+        "write_to_file",
+        "replace_file_content",
+        "list_dir",
+        "run_command"
+      ],
+      "write_boundary": {
+        "allowed_path_patterns": [
+          "CapCut_Drafts/*/**",
+          "*/CapCut/User Data/Projects/com.lveditor.draft/*/**",
+          "episodes/*/ho_so_tai_lieu/youtube_packaging.json",
+          "episodes/*/video_xuat/export_manifest.json"
+        ],
+        "forbidden_path_patterns": [
+          "episodes/*/nan_nhan/**",
+          "episodes/*/cold_open/**"
+        ]
+      },
+      "skills": [
+        "forensic-capcut-draft-builder",
+        "capcut-true-crime-editor"
+      ]
+    },
+    {
+      "name": "AdversarialAuditService",
+      "display_name": "Subagent 5: Supreme Gatekeeper (8 Quantitative Gates)",
+      "service_entrypoint": "core.services.adversarial_audit_service:AdversarialAuditService",
+      "description": "Supreme Gatekeeper enforcing all 8 Quantitative Production Gates with Strict Binary Veto Authority. Audits photo provenance, conditional DAR, 3-stage pacing, action-level veto, alternating photo zoom, CapCut multi-timeline integrity, folder quotas, and YouTube packaging.",
+      "capabilities": {
+        "agent_behavior": "AUTONOMOUS",
+        "budget_limits": {
+          "max_tool_calls": 50,
+          "max_duration_seconds": 900
+        }
+      },
+      "tool_whitelist": [
+        "view_file",
+        "write_to_file",
+        "list_dir",
+        "find_by_name",
+        "run_command"
+      ],
+      "write_boundary": {
+        "allowed_path_patterns": [
+          "episodes/*/thanh_pham_kiem_dinh/quality_audit_report.json*",
+          "episodes/*/thanh_pham_kiem_dinh/extended_8gate_audit_report.json",
+          "episodes/*/thanh_pham_kiem_dinh/*_Visual_Audit.jpg",
+          "episodes/*/ho_so_tai_lieu/remediation_tickets.json"
+        ],
+        "forbidden_path_patterns": [
+          "CapCut_Drafts/**",
+          "episodes/*/cold_open/**",
+          "episodes/*/nan_nhan/**"
+        ]
+      },
+      "skills": [
+        "forensic-adversarial-auditor"
+      ]
+    }
+  ]
+}

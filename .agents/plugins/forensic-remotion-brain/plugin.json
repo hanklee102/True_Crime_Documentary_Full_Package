@@ -1,0 +1,15 @@
+{
+  "name": "forensic-remotion-brain",
+  "displayName": "Forensic Remotion V6.5 Closed-Loop Brain",
+  "version": "6.5.0",
+  "description": "Closed-loop AI Showrunner & Remotion V6.5 Brain for all 402 Forensic Files episodes (S01–S14, 4:3 SD & 16:9 HD): auto-downloads missing broadcast MP4s (aria2c 8x + yt-dlp), enriches whitelisted/anonymous-victim dossiers via trafilatura, enforces PySceneDetect + RapidOCR title-card single-shot hygiene, auto-tops-up Storyblocks MCP + OpenCLIP/SigLIP B-roll, renders dynamic OpenStreetMap vector case maps & 0% episode-ID/title visual anonymity, and compiles S13E01/S05E01 Gold-Standard Pre-Render Drafts (10/10 V6 + 8/8 Gates).",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Antigravity True Crime Studio"
+  },
+  "suggestedPrompts": [
+    "Sản xuất khép kín từ A-Z bản nháp chuẩn vàng V6.5 cho tập mới bất kỳ (0% rò rỉ mã/tên tập lên hình, bản đồ vector OpenStreetMap riêng cho từng vụ án, Storyblocks MCP + SigLIP B-roll và dừng ở Pre-Render Draft)",
+    "Làm mới hoặc nâng cấp tập đã có lên chuẩn V6.5 bằng lệnh upgrade-v6 (dọn sạch nhãn cũ, dựng bản đồ địa không gian động, 0% đụng chạm CapCut_Drafts)",
+    "Kiểm định nghiêm ngặt tập phim theo chuẩn V6.5 (zero_onscreen_episode_id_and_title_leak + dynamic_case_map_geometry_ok + Audience Gate + 8/8 Gates + 10/10 V6)"
+  ]
+}

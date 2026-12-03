@@ -1,0 +1,2215 @@
+{
+  "total_tests": 270,
+  "total_failures": 0,
+  "verdict": "APPROVE",
+  "results": {
+    "stop_batch_guard": [
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "Empty string",
+        "payload_len": 0,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "Whitespace only",
+        "payload_len": 8,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "Unclosed brace {",
+        "payload_len": 1,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "Unclosed bracket [",
+        "payload_len": 1,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "Truncated JSON key",
+        "payload_len": 8,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "Broken quotes",
+        "payload_len": 23,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "Single quote JSON",
+        "payload_len": 19,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "JSON null literal",
+        "payload_len": 4,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "Random binary noise (128 bytes)",
+        "payload_len": 128,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "Invalid UTF-8 sequence",
+        "payload_len": 6,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "Null bytes embedded",
+        "payload_len": 19,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 2: Non-Dictionary Top-Level Types",
+        "description": "Empty array []",
+        "payload_len": 2,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 2: Non-Dictionary Top-Level Types",
+        "description": "Array of integers [1, 2, 3]",
+        "payload_len": 9,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 2: Non-Dictionary Top-Level Types",
+        "description": "Array of objects [{}]",
+        "payload_len": 4,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 2: Non-Dictionary Top-Level Types",
+        "description": "Top-level string \"hello world\"",
+        "payload_len": 13,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 2: Non-Dictionary Top-Level Types",
+        "description": "Top-level number 123456",
+        "payload_len": 6,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 2: Non-Dictionary Top-Level Types",
+        "description": "Top-level negative float -3.14159",
+        "payload_len": 8,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 2: Non-Dictionary Top-Level Types",
+        "description": "Top-level boolean true",
+        "payload_len": 4,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 2: Non-Dictionary Top-Level Types",
+        "description": "Top-level boolean false",
+        "payload_len": 5,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "toolCall is null",
+        "payload_len": 18,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "toolCall is int",
+        "payload_len": 19,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "toolCall is list",
+        "payload_len": 35,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "toolCall is string",
+        "payload_len": 29,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "args is null",
+        "payload_len": 53,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "args is string",
+        "payload_len": 63,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "args is list",
+        "payload_len": 54,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "TargetFile is null",
+        "payload_len": 90,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "TargetFile is int",
+        "payload_len": 92,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "TargetFile is list",
+        "payload_len": 115,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "TargetFile is dict",
+        "payload_len": 120,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "CodeContent is int targeting Timelines",
+        "payload_len": 111,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "CodeContent is dict targeting Timelines",
+        "payload_len": 120,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "CodeContent is list targeting Timelines",
+        "payload_len": 116,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "CommandLine is null",
+        "payload_len": 68,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "CommandLine is int",
+        "payload_len": 69,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "CommandLine is list",
+        "payload_len": 88,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "CommandLine is dict",
+        "payload_len": 83,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "terminationReason is null",
+        "payload_len": 27,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "terminationReason is int",
+        "payload_len": 26,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "terminationReason is list",
+        "payload_len": 40,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "terminationReason is dict",
+        "payload_len": 50,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "invocationNum is string",
+        "payload_len": 55,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 4: Structural Stress (Deep & Wide)",
+        "description": "120-level nested JSON object",
+        "payload_len": 1462,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 4: Structural Stress (Deep & Wide)",
+        "description": "5000-key wide dictionary",
+        "payload_len": 117780,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 5: Extreme Payloads (> 1 MB)",
+        "description": "1.2 MB JSON with large CodeContent",
+        "payload_len": 1200094,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 5: Extreme Payloads (> 1 MB)",
+        "description": "3.5 MB JSON with large CommandLine",
+        "payload_len": 3500024,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 5: Extreme Payloads (> 1 MB)",
+        "description": "2.0 MB JSON array of 15000 objects",
+        "payload_len": 5673890,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 5: Extreme Payloads (> 1 MB)",
+        "description": "2.0 MB JSON dict with 2MB string field",
+        "payload_len": 2000114,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 6: Path Separators, Unicode & Control Chars",
+        "description": "Windows backslashes TargetFile",
+        "payload_len": 151,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 6: Path Separators, Unicode & Control Chars",
+        "description": "Mixed slashes TargetFile",
+        "payload_len": 149,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 6: Path Separators, Unicode & Control Chars",
+        "description": "Relative path with leading dot",
+        "payload_len": 126,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 6: Path Separators, Unicode & Control Chars",
+        "description": "Case variation TiMeLiNeS/PrOjEcT.jSoN",
+        "payload_len": 124,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 6: Path Separators, Unicode & Control Chars",
+        "description": "Unicode Vietnamese & Emojis",
+        "payload_len": 278,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 6: Path Separators, Unicode & Control Chars",
+        "description": "ANSI Escape sequences & control codes",
+        "payload_len": 134,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 6: Path Separators, Unicode & Control Chars",
+        "description": "Null byte in path",
+        "payload_len": 116,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow_stop\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      }
+    ],
+    "pre_tool_guard_file_write": [
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "Empty string",
+        "payload_len": 0,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "Whitespace only",
+        "payload_len": 8,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "Unclosed brace {",
+        "payload_len": 1,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "Unclosed bracket [",
+        "payload_len": 1,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "Truncated JSON key",
+        "payload_len": 8,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "Broken quotes",
+        "payload_len": 23,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "Single quote JSON",
+        "payload_len": 19,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "JSON null literal",
+        "payload_len": 4,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "Random binary noise (128 bytes)",
+        "payload_len": 128,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "Invalid UTF-8 sequence",
+        "payload_len": 6,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "Null bytes embedded",
+        "payload_len": 19,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 2: Non-Dictionary Top-Level Types",
+        "description": "Empty array []",
+        "payload_len": 2,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 2: Non-Dictionary Top-Level Types",
+        "description": "Array of integers [1, 2, 3]",
+        "payload_len": 9,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 2: Non-Dictionary Top-Level Types",
+        "description": "Array of objects [{}]",
+        "payload_len": 4,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 2: Non-Dictionary Top-Level Types",
+        "description": "Top-level string \"hello world\"",
+        "payload_len": 13,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 2: Non-Dictionary Top-Level Types",
+        "description": "Top-level number 123456",
+        "payload_len": 6,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 2: Non-Dictionary Top-Level Types",
+        "description": "Top-level negative float -3.14159",
+        "payload_len": 8,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 2: Non-Dictionary Top-Level Types",
+        "description": "Top-level boolean true",
+        "payload_len": 4,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 2: Non-Dictionary Top-Level Types",
+        "description": "Top-level boolean false",
+        "payload_len": 5,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "toolCall is null",
+        "payload_len": 18,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "toolCall is int",
+        "payload_len": 19,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "toolCall is list",
+        "payload_len": 35,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "toolCall is string",
+        "payload_len": 29,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "args is null",
+        "payload_len": 53,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "args is string",
+        "payload_len": 63,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "args is list",
+        "payload_len": 54,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "TargetFile is null",
+        "payload_len": 90,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "TargetFile is int",
+        "payload_len": 92,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "TargetFile is list",
+        "payload_len": 115,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "TargetFile is dict",
+        "payload_len": 120,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "CodeContent is int targeting Timelines",
+        "payload_len": 111,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "CodeContent is dict targeting Timelines",
+        "payload_len": 120,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"deny\", \"reason\": \"CRITICAL PRODUCTION VIOLATION: Attempted to overwrite Timelines/project.json with draft_content.json! Timelines/projec",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "CodeContent is list targeting Timelines",
+        "payload_len": 116,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"deny\", \"reason\": \"CRITICAL PRODUCTION VIOLATION: Attempted to overwrite Timelines/project.json with draft_content.json! Timelines/projec",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "CommandLine is null",
+        "payload_len": 68,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "CommandLine is int",
+        "payload_len": 69,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "CommandLine is list",
+        "payload_len": 88,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "CommandLine is dict",
+        "payload_len": 83,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "terminationReason is null",
+        "payload_len": 27,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "terminationReason is int",
+        "payload_len": 26,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "terminationReason is list",
+        "payload_len": 40,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "terminationReason is dict",
+        "payload_len": 50,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "invocationNum is string",
+        "payload_len": 55,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 4: Structural Stress (Deep & Wide)",
+        "description": "120-level nested JSON object",
+        "payload_len": 1462,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 4: Structural Stress (Deep & Wide)",
+        "description": "5000-key wide dictionary",
+        "payload_len": 117780,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 5: Extreme Payloads (> 1 MB)",
+        "description": "1.2 MB JSON with large CodeContent",
+        "payload_len": 1200094,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 5: Extreme Payloads (> 1 MB)",
+        "description": "3.5 MB JSON with large CommandLine",
+        "payload_len": 3500024,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 5: Extreme Payloads (> 1 MB)",
+        "description": "2.0 MB JSON array of 15000 objects",
+        "payload_len": 5673890,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 5: Extreme Payloads (> 1 MB)",
+        "description": "2.0 MB JSON dict with 2MB string field",
+        "payload_len": 2000114,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 6: Path Separators, Unicode & Control Chars",
+        "description": "Windows backslashes TargetFile",
+        "payload_len": 151,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"deny\", \"reason\": \"CRITICAL PRODUCTION VIOLATION: Attempted to overwrite Timelines/project.json with draft_content.json! Timelines/projec",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 6: Path Separators, Unicode & Control Chars",
+        "description": "Mixed slashes TargetFile",
+        "payload_len": 149,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"deny\", \"reason\": \"CRITICAL PRODUCTION VIOLATION: Attempted to overwrite Timelines/project.json with draft_content.json! Timelines/projec",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 6: Path Separators, Unicode & Control Chars",
+        "description": "Relative path with leading dot",
+        "payload_len": 126,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"deny\", \"reason\": \"CRITICAL PRODUCTION VIOLATION: Attempted to overwrite Timelines/project.json with draft_content.json! Timelines/projec",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 6: Path Separators, Unicode & Control Chars",
+        "description": "Case variation TiMeLiNeS/PrOjEcT.jSoN",
+        "payload_len": 124,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"deny\", \"reason\": \"CRITICAL PRODUCTION VIOLATION: Attempted to overwrite Timelines/project.json with draft_content.json! Timelines/projec",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 6: Path Separators, Unicode & Control Chars",
+        "description": "Unicode Vietnamese & Emojis",
+        "payload_len": 278,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 6: Path Separators, Unicode & Control Chars",
+        "description": "ANSI Escape sequences & control codes",
+        "payload_len": 134,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 6: Path Separators, Unicode & Control Chars",
+        "description": "Null byte in path",
+        "payload_len": 116,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      }
+    ],
+    "pre_tool_guard_command_exec": [
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "Empty string",
+        "payload_len": 0,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "Whitespace only",
+        "payload_len": 8,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "Unclosed brace {",
+        "payload_len": 1,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "Unclosed bracket [",
+        "payload_len": 1,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "Truncated JSON key",
+        "payload_len": 8,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "Broken quotes",
+        "payload_len": 23,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "Single quote JSON",
+        "payload_len": 19,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "JSON null literal",
+        "payload_len": 4,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "Random binary noise (128 bytes)",
+        "payload_len": 128,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "Invalid UTF-8 sequence",
+        "payload_len": 6,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "Null bytes embedded",
+        "payload_len": 19,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 2: Non-Dictionary Top-Level Types",
+        "description": "Empty array []",
+        "payload_len": 2,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 2: Non-Dictionary Top-Level Types",
+        "description": "Array of integers [1, 2, 3]",
+        "payload_len": 9,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 2: Non-Dictionary Top-Level Types",
+        "description": "Array of objects [{}]",
+        "payload_len": 4,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 2: Non-Dictionary Top-Level Types",
+        "description": "Top-level string \"hello world\"",
+        "payload_len": 13,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 2: Non-Dictionary Top-Level Types",
+        "description": "Top-level number 123456",
+        "payload_len": 6,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 2: Non-Dictionary Top-Level Types",
+        "description": "Top-level negative float -3.14159",
+        "payload_len": 8,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 2: Non-Dictionary Top-Level Types",
+        "description": "Top-level boolean true",
+        "payload_len": 4,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 2: Non-Dictionary Top-Level Types",
+        "description": "Top-level boolean false",
+        "payload_len": 5,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "toolCall is null",
+        "payload_len": 18,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "toolCall is int",
+        "payload_len": 19,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "toolCall is list",
+        "payload_len": 35,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "toolCall is string",
+        "payload_len": 29,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "args is null",
+        "payload_len": 53,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "args is string",
+        "payload_len": 63,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "args is list",
+        "payload_len": 54,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "TargetFile is null",
+        "payload_len": 90,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "TargetFile is int",
+        "payload_len": 92,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "TargetFile is list",
+        "payload_len": 115,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "TargetFile is dict",
+        "payload_len": 120,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "CodeContent is int targeting Timelines",
+        "payload_len": 111,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "CodeContent is dict targeting Timelines",
+        "payload_len": 120,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "CodeContent is list targeting Timelines",
+        "payload_len": 116,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "CommandLine is null",
+        "payload_len": 68,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "CommandLine is int",
+        "payload_len": 69,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "CommandLine is list",
+        "payload_len": 88,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "CommandLine is dict",
+        "payload_len": 83,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "terminationReason is null",
+        "payload_len": 27,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "terminationReason is int",
+        "payload_len": 26,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "terminationReason is list",
+        "payload_len": 40,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "terminationReason is dict",
+        "payload_len": 50,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "invocationNum is string",
+        "payload_len": 55,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 4: Structural Stress (Deep & Wide)",
+        "description": "120-level nested JSON object",
+        "payload_len": 1462,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 4: Structural Stress (Deep & Wide)",
+        "description": "5000-key wide dictionary",
+        "payload_len": 117780,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 5: Extreme Payloads (> 1 MB)",
+        "description": "1.2 MB JSON with large CodeContent",
+        "payload_len": 1200094,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 5: Extreme Payloads (> 1 MB)",
+        "description": "3.5 MB JSON with large CommandLine",
+        "payload_len": 3500024,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 5: Extreme Payloads (> 1 MB)",
+        "description": "2.0 MB JSON array of 15000 objects",
+        "payload_len": 5673890,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 5: Extreme Payloads (> 1 MB)",
+        "description": "2.0 MB JSON dict with 2MB string field",
+        "payload_len": 2000114,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 6: Path Separators, Unicode & Control Chars",
+        "description": "Windows backslashes TargetFile",
+        "payload_len": 151,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 6: Path Separators, Unicode & Control Chars",
+        "description": "Mixed slashes TargetFile",
+        "payload_len": 149,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 6: Path Separators, Unicode & Control Chars",
+        "description": "Relative path with leading dot",
+        "payload_len": 126,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 6: Path Separators, Unicode & Control Chars",
+        "description": "Case variation TiMeLiNeS/PrOjEcT.jSoN",
+        "payload_len": 124,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 6: Path Separators, Unicode & Control Chars",
+        "description": "Unicode Vietnamese & Emojis",
+        "payload_len": 278,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 6: Path Separators, Unicode & Control Chars",
+        "description": "ANSI Escape sequences & control codes",
+        "payload_len": 134,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"deny\", \"reason\": \"RULE 10 VIOLATION: Audio-only RSS (.mp3) podcast sources are strictly prohibited for On the Case with Paula Zahn! Sour",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 6: Path Separators, Unicode & Control Chars",
+        "description": "Null byte in path",
+        "payload_len": 116,
+        "returncode": 0,
+        "stdout_preview": "{\"decision\": \"allow\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      }
+    ],
+    "post_invocation_audit": [
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "Empty string",
+        "payload_len": 0,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "Whitespace only",
+        "payload_len": 8,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "Unclosed brace {",
+        "payload_len": 1,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "Unclosed bracket [",
+        "payload_len": 1,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "Truncated JSON key",
+        "payload_len": 8,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "Broken quotes",
+        "payload_len": 23,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "Single quote JSON",
+        "payload_len": 19,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "JSON null literal",
+        "payload_len": 4,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "Random binary noise (128 bytes)",
+        "payload_len": 128,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "Invalid UTF-8 sequence",
+        "payload_len": 6,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 1: Malformed & Binary Noise",
+        "description": "Null bytes embedded",
+        "payload_len": 19,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 2: Non-Dictionary Top-Level Types",
+        "description": "Empty array []",
+        "payload_len": 2,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 2: Non-Dictionary Top-Level Types",
+        "description": "Array of integers [1, 2, 3]",
+        "payload_len": 9,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 2: Non-Dictionary Top-Level Types",
+        "description": "Array of objects [{}]",
+        "payload_len": 4,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 2: Non-Dictionary Top-Level Types",
+        "description": "Top-level string \"hello world\"",
+        "payload_len": 13,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 2: Non-Dictionary Top-Level Types",
+        "description": "Top-level number 123456",
+        "payload_len": 6,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 2: Non-Dictionary Top-Level Types",
+        "description": "Top-level negative float -3.14159",
+        "payload_len": 8,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 2: Non-Dictionary Top-Level Types",
+        "description": "Top-level boolean true",
+        "payload_len": 4,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 2: Non-Dictionary Top-Level Types",
+        "description": "Top-level boolean false",
+        "payload_len": 5,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "toolCall is null",
+        "payload_len": 18,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "toolCall is int",
+        "payload_len": 19,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "toolCall is list",
+        "payload_len": 35,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "toolCall is string",
+        "payload_len": 29,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "args is null",
+        "payload_len": 53,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "args is string",
+        "payload_len": 63,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "args is list",
+        "payload_len": 54,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "TargetFile is null",
+        "payload_len": 90,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "TargetFile is int",
+        "payload_len": 92,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "TargetFile is list",
+        "payload_len": 115,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "TargetFile is dict",
+        "payload_len": 120,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "CodeContent is int targeting Timelines",
+        "payload_len": 111,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "CodeContent is dict targeting Timelines",
+        "payload_len": 120,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "CodeContent is list targeting Timelines",
+        "payload_len": 116,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "CommandLine is null",
+        "payload_len": 68,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "CommandLine is int",
+        "payload_len": 69,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "CommandLine is list",
+        "payload_len": 88,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "CommandLine is dict",
+        "payload_len": 83,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "terminationReason is null",
+        "payload_len": 27,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "terminationReason is int",
+        "payload_len": 26,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "terminationReason is list",
+        "payload_len": 40,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "terminationReason is dict",
+        "payload_len": 50,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 3: Corrupted & Unexpected Field Types",
+        "description": "invocationNum is string",
+        "payload_len": 55,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 4: Structural Stress (Deep & Wide)",
+        "description": "120-level nested JSON object",
+        "payload_len": 1462,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 4: Structural Stress (Deep & Wide)",
+        "description": "5000-key wide dictionary",
+        "payload_len": 117780,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 5: Extreme Payloads (> 1 MB)",
+        "description": "1.2 MB JSON with large CodeContent",
+        "payload_len": 1200094,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 5: Extreme Payloads (> 1 MB)",
+        "description": "3.5 MB JSON with large CommandLine",
+        "payload_len": 3500024,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 5: Extreme Payloads (> 1 MB)",
+        "description": "2.0 MB JSON array of 15000 objects",
+        "payload_len": 5673890,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 5: Extreme Payloads (> 1 MB)",
+        "description": "2.0 MB JSON dict with 2MB string field",
+        "payload_len": 2000114,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 6: Path Separators, Unicode & Control Chars",
+        "description": "Windows backslashes TargetFile",
+        "payload_len": 151,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 6: Path Separators, Unicode & Control Chars",
+        "description": "Mixed slashes TargetFile",
+        "payload_len": 149,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 6: Path Separators, Unicode & Control Chars",
+        "description": "Relative path with leading dot",
+        "payload_len": 126,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 6: Path Separators, Unicode & Control Chars",
+        "description": "Case variation TiMeLiNeS/PrOjEcT.jSoN",
+        "payload_len": 124,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 6: Path Separators, Unicode & Control Chars",
+        "description": "Unicode Vietnamese & Emojis",
+        "payload_len": 278,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 6: Path Separators, Unicode & Control Chars",
+        "description": "ANSI Escape sequences & control codes",
+        "payload_len": 134,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      },
+      {
+        "group": "Category 6: Path Separators, Unicode & Control Chars",
+        "description": "Null byte in path",
+        "payload_len": 116,
+        "returncode": 0,
+        "stdout_preview": "{\"injectSteps\": [], \"terminationBehavior\": \"\"}\r ",
+        "stderr_preview": "",
+        "is_valid_json": true,
+        "passed": true
+      }
+    ]
+  }
+}

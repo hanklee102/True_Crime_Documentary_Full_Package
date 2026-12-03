@@ -1,0 +1,88 @@
+# ==============================================================================
+# True Crime Documentary Full Package — Git Ignore Rules
+# Excludes ~1.16 TB of broadcast media, rendered videos, AI weights, venvs,
+# node_modules, CapCut drafts, and ephemeral runtime artifacts while preserving
+# 100% of source code, Remotion Studio, scripts, tests, skills, rules, & docs.
+# ==============================================================================
+
+# --- Giant Media, Episode Workspaces & Rendered Outputs ---
+/episodes/
+/output_marathon_2h/
+/output_paula_zahn_tail/
+/assets/
+/downloads/
+/channels/
+/Video_Vu_An/
+/Video_Doi_Chieu_Forensic_Files/
+/Video_Doi_Chieu_The_First_48/
+/Minh_Hoa_Cach_Lach_Hinh_Anh/
+/CapCut_Drafts/
+/footage true crime/
+/footage true crime.zip
+
+# --- Python & Node Environments ---
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+node_modules/
+Remotion_Studio/.venv/
+Remotion_Studio/node_modules/
+Remotion_Studio/out/
+Remotion_Studio/public/media/
+Remotion_Studio/.daemons.json
+
+# --- Ephemeral Agent Scratch, Locks & Runtime Artifacts ---
+.agents/teamwork/
+.agents/.hook_state/
+.runtime_locks/
+*.log
+*.tmp
+*.part
+*.bak
+*.bak.*
+*.orig.bak.jpg
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# --- Secrets, Tokens & Local Credentials ---
+.env
+.env.*
+!.env.example
+token.json
+credentials.json
+*client_secret*.json
+*.pem
+*.key
+*.db
+*.sqlite
+*.sqlite3
+
+# --- Large Binary Media, Archives & AI Model Weights ---
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.aac
+*.zip
+*.7z
+*.rar
+*.tar.gz
+*.onnx
+*.pth
+*.pt
+*.safetensors
+*.ckpt
+*.bin

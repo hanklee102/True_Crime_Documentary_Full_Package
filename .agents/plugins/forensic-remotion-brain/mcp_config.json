@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "forensic-remotion-brain-mcp": {
+      "command": "C:\\Program Files\\nodejs\\node.exe",
+      "args": [
+        "d:\\True_Crime_Documentary_Full_Package\\.agents\\plugins\\forensic-remotion-brain\\scripts\\brain_mcp_server.mjs"
+      ],
+      "env": {
+        "FORENSIC_BRAIN_REPO_ROOT": "d:\\True_Crime_Documentary_Full_Package",
+        "PYTHONIOENCODING": "utf-8",
+        "PATH": "C:\\Program Files\\nodejs;C:\\Windows\\System32;C:\\Windows"
+      }
+    }
+  }
+}

@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S14E01 Audit Verification</title>
+<style>
+:root {
+  --background: #0f1117;
+  --foreground: #f3f4f6;
+  --card: #181b24;
+  --card-foreground: #f3f4f6;
+  --border: #282d3d;
+  --muted: #1e2330;
+  --muted-foreground: #9ca3af;
+  --primary: #3b82f6;
+  --primary-foreground: #ffffff;
+  --success: #10b981;
+  --danger: #ef4444;
+  --warning: #f59e0b;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: transparent;
+  color: var(--foreground);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 13px;
+  line-height: 1.4;
+  padding: 8px;
+}
+.card {
+  max-height: 480px;
+  overflow-y: auto;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+}
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  gap: 8px;
+}
+.title-group {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+.ep-id {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--foreground);
+}
+.draft-name {
+  font-size: 11px;
+  color: var(--muted-foreground);
+  max-width: 220px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.verdict-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 9999px;
+  background: rgba(16, 185, 129, 0.15);
+  color: var(--success, #10b981);
+  border: 1px solid rgba(16, 185, 129, 0.35);
+}
+.gate-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+  margin-bottom: 10px;
+}
+.gate-pill {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 8px;
+  border-radius: 6px;
+  background: var(--muted);
+  border: 1px solid var(--border);
+  font-size: 11px;
+  font-weight: 600;
+}
+.gate-pill .dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+}
+.led-pass .dot { background: var(--success); box-shadow: 0 0 5px var(--success); }
+.led-fail .dot { background: var(--danger); box-shadow: 0 0 5px var(--danger); }
+.led-warn .dot { background: var(--warning); box-shadow: 0 0 5px var(--warning); }
+.led-pass { border-color: rgba(16, 185, 129, 0.3); }
+.led-fail { border-color: rgba(239, 68, 68, 0.3); background: rgba(239, 68, 68, 0.08); }
+.led-warn { border-color: rgba(245, 158, 11, 0.3); }
+.ticket-box {
+  background: rgba(239, 68, 68, 0.06);
+  border: 1px solid rgba(239, 68, 68, 0.25);
+  border-radius: 6px;
+  padding: 8px 10px;
+  margin-bottom: 10px;
+}
+.ticket-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  margin-bottom: 4px;
+}
+.ticket-badge {
+  font-size: 9px;
+  font-weight: 800;
+  background: var(--danger);
+  color: #ffffff;
+  padding: 1px 5px;
+  border-radius: 3px;
+}
+.ticket-details {
+  font-size: 11px;
+  color: var(--muted-foreground);
+  margin-bottom: 6px;
+}
+.ticket-cmd {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #090a0f;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 4px 6px;
+}
+.ticket-cmd code {
+  flex: 1;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 10px;
+  color: #38bdf8;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.copy-btn {
+  background: var(--muted);
+  color: var(--foreground);
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  padding: 2px 6px;
+  font-size: 10px;
+  cursor: pointer;
+}
+.copy-btn:hover {
+  background: var(--primary);
+  color: var(--primary-foreground);
+}
+.pass-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(16, 185, 129, 0.08);
+  border: 1px solid rgba(16, 185, 129, 0.25);
+  border-radius: 6px;
+  padding: 8px 10px;
+  color: var(--success);
+  font-size: 11px;
+  margin-bottom: 10px;
+}
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 6px;
+  border-top: 1px solid var(--border);
+  font-size: 11px;
+}
+.sidecar-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 600;
+}
+.sidecar-pill:hover {
+  text-decoration: underline;
+}
+.ts {
+  color: var(--muted-foreground);
+  font-size: 10px;
+}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="header">
+    <div class="title-group">
+      <span class="ep-id">S14E01</span>
+      <span class="draft-name" title="Forensic_Files_S14E01_Purebread_V4_Full16x9_20m03s">Forensic_Files_S14E01_Purebread_V4_Full16x9_20m03s</span>
+    </div>
+    <div class="verdict-pill">
+      <span>PASS</span>
+      
+    </div>
+  </div>
+
+  <div class="gate-grid">
+    <div class="gate-pill led-pass" title="Gate 1: Provenance & Zero Cannibalization [PASS]"><span class="dot"></span><span class="num">G1</span></div><div class="gate-pill led-pass" title="Gate 2: Conditional DAR Framing & Coupled Audio [PASS]"><span class="dot"></span><span class="num">G2</span></div><div class="gate-pill led-pass" title="Gate 3: 3-Stage Timeline Pacing & Witness Bounds [PASS]"><span class="dot"></span><span class="num">G3</span></div><div class="gate-pill led-pass" title="Gate 4: Semantic Alignment & ActionLevel Veto [PASS]"><span class="dot"></span><span class="num">G4</span></div><div class="gate-pill led-pass" title="Gate 5: Photo Zoom Dynamics & Active Speaker Veto [PASS]"><span class="dot"></span><span class="num">G5</span></div><div class="gate-pill led-pass" title="Gate 6: Draft Integrity & CapCut Registration [PASS]"><span class="dot"></span><span class="num">G6</span></div><div class="gate-pill led-pass" title="Gate 7: Canonical 8-Folder Quotas & Real Human Faces [PASS]"><span class="dot"></span><span class="num">G7</span></div><div class="gate-pill led-pass" title="Gate 8: YouTube Packaging & Cryptographic Seal [PASS]"><span class="dot"></span><span class="num">G8</span></div>
+  </div>
+
+  
+            <div class="pass-box">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>100% of 8 Quantitative Production Gates verified with SHA-256 seal.</span>
+            </div>
+            
+
+  <div class="footer">
+    <a class="sidecar-pill" href="sidecar://true-crime-observability/?episode=S14E01">
+      Open in Sidecar Pane &rarr;
+    </a>
+    <span class="ts">2026-11-04T08:55:03</span>
+  </div>
+</div>
+</body>
+</html>

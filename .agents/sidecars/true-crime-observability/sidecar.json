@@ -1,0 +1,29 @@
+{
+  "id": "true-crime-observability",
+  "name": "True Crime Production Observability",
+  "description": "Antigravity 2.0 dual-surface Generative UI and observability system for the True Crime documentary production pipeline (8-Gate Verification, Case Asset Browser, Paula Zahn Cooldown Ledger).",
+  "version": "2.0.0",
+  "has_web_ui": true,
+  "entrypoint": "ui/index.html",
+  "daemon_entrypoint": "core/services/sidecar_observability_server.py",
+  "restart_policy": "always",
+  "ui_config": {
+    "views": [
+      {
+        "id": "main_observability_dashboard",
+        "title": "True Crime Observability Dashboard",
+        "entrypoint": "SIDECAR_UI_ENTRYPOINT_AUX_PANE",
+        "default_active": true
+      }
+    ]
+  },
+  "capabilities": [
+    "8gate_audit_verification",
+    "case_asset_browser",
+    "paula_zahn_ledger",
+    "media_streaming_range",
+    "dynamic_thumbnails"
+  ],
+  "author": "Antigravity Pipeline Team",
+  "license": "Proprietary"
+}

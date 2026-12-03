@@ -1,0 +1,197 @@
+    1: """
+       initialize_and_audit_s13_folders.py
+       ===================================
+       Milestone 2 Scaffolding & Verification:
+       Initializes the canonical 9-folder structure for all 50 episodes of Season 13
+       (S13E01 through S13E50) under episodes/ using EpisodePathResolver.
+       
+       Enforces Rule 7 from AGENTS.md:
+       Standardized 9 subfolders per episode:
+       - nan_nhan/
+       - hung_thu/
+       - boi_canh/
+       - chung_cu_phap_y/
+       - nhan_chung_dieu_tra/
+       - cold_open/
+       - ho_so_tai_lieu/
+       - thanh_pham_kiem_dinh/
+       - video_xuat/
+       
+       Validates all 50 folders (450 subfolders total) using EpisodePathResolver
+       and generates episodes/s13_folder_verification_audit.json.
+       """
+       
+    1: from __future__ import annotations
+       
+    1: import datetime
+    1: import json
+    1: import sys
+    1: from pathlib import Path
+    1: from typing import Any, Dict, List
+       
+       # Ensure Forensic_Files_iOS27_App is in sys.path
+    1: SCRIPT_DIR = Path(__file__).resolve().parent
+    1: WORKSPACE_ROOT = SCRIPT_DIR.parent
+    1: APP_ROOT = WORKSPACE_ROOT / "Forensic_Files_iOS27_App"
+    1: EPISODES_ROOT = WORKSPACE_ROOT / "episodes"
+    1: AUDIT_JSON_PATH = EPISODES_ROOT / "s13_folder_verification_audit.json"
+       
+    1: if str(APP_ROOT) not in sys.path:
+    1:     sys.path.insert(0, str(APP_ROOT))
+       
+    1: from core.adapters.episode_path_resolver import (
+           SUBFOLDERS,
+           EpisodePathResolver,
+           normalize_episode_code,
+       )
+       
+       
+    1: def scaffold_and_audit_s13(
+    1:     start_ep: int = 1,
+    1:     end_ep: int = 50,
+    1:     workspace_root: Path = WORKSPACE_ROOT,
+       ) -> Dict[str, Any]:
+    1:     resolver = EpisodePathResolver(workspace_root=workspace_root, prefer_canonical=True)
+       
+    1:     expected_subfolders = list(SUBFOLDERS)
+    1:     episodes_data: Dict[str, Any] = {}
+       
+    1:     total_episodes_planned = end_ep - start_ep + 1
+    1:     total_episodes_verified = 0
+    1:     total_subfolders_expected = total_episodes_planned * len(expected_subfolders)
+    1:     total_subfolders_verified = 0
+    1:     total_missing_subfolders = 0
+       
+    1:     print(f"======================================================================")
+    1:     print(f"Initializing Season 13 Canonical 9-Folder Tree ({total_episodes_planned} episodes)")
+    1:     print(f"Episodes: S13E{start_ep:02d} -> S13E{end_ep:02d}")
+    1:     print(f"Target Root: {workspace_root / 'episodes'}")
+    1:     print(f"Subfolders per episode: {len(expected_subfolders)} {expected_subfolders}")
+    1:     print(f"======================================================================\n")
+       
+   51:     for ep_num in range(start_ep, end_ep + 1):
+   50:         ep_code = f"S13E{ep_num:02d}"
+   50:         ep_up, ep_low = normalize_episode_code(ep_code)
+   50:         assert ep_up == ep_code, f"Normalization mismatch for {ep_code}: {ep_up}"
+       
+               # 1. Initialize canonical structure via EpisodePathResolver
+   50:         ep_root = resolver.ensure_episode_structure(ep_code)
+       
+               # 2. Verify root folder exists
+   50:         root_exists = ep_root.exists() and ep_root.is_dir()
+   50:         if not root_exists:
+                   print(f"[-] FAILED: Root folder does not exist for {ep_code}: {ep_root}")
+       
+               # 3. Verify subfolders
+   50:         subfolder_status: Dict[str, Dict[str, Any]] = {}
+   50:         missing_subs: List[str] = []
+   50:         found_subs: List[str] = []
+       
+               # Find all actual child directories
+  500:         actual_dirs = [d.name for d in ep_root.iterdir() if d.is_dir()]
+       
+  500:         for sub in expected_subfolders:
+  450:             sub_path = ep_root / sub
+  450:             resolved_sub = resolver.get_subfolder(ep_code, sub)
+  450:             resolved_str = resolver.get_subfolder_str(ep_code, sub)
+       
+  450:             exists = sub_path.exists() and sub_path.is_dir()
+  450:             path_match = resolved_sub == sub_path and resolved_str == str(sub_path)
+       
+  450:             if exists:
+  450:                 total_subfolders_verified += 1
+  450:                 found_subs.append(sub)
+                   else:
+                       total_missing_subfolders += 1
+                       missing_subs.append(sub)
+       
+  450:             subfolder_status[sub] = {
+  450:                 "status": "EXISTS" if exists else "MISSING",
+  450:                 "path": str(sub_path),
+  450:                 "resolved_match": path_match,
+                   }
+       
+               # Check export directory method
+   50:         export_dir = resolver.get_export_dir(ep_code)
+   50:         export_dir_match = export_dir == (ep_root / "video_xuat") and export_dir.is_dir()
+       
+               # Check case insensitivity
+   50:         root_from_lower = resolver.get_episode_root(ep_low)
+   50:         case_insensitive_match = root_from_lower == ep_root
+       
+               # Check normalized ID
+   50:         normalized_check = resolver.normalize_episode_id(ep_code) == ep_up
+       
+  500:         extra_subs = [d for d in actual_dirs if d not in expected_subfolders]
+       
+   50:         ep_passed = (
+  250:             root_exists
+   50:             and len(missing_subs) == 0
+   50:             and export_dir_match
+   50:             and case_insensitive_match
+   50:             and normalized_check
+   50:             and len(extra_subs) == 0
+               )
+       
+   50:         if ep_passed:
+   50:             total_episodes_verified += 1
+       
+   50:         episodes_data[ep_code] = {
+   50:             "episode_id": ep_code,
+   50:             "canonical_path": str(ep_root),
+   50:             "status": "VERIFIED" if ep_passed else "FAILED",
+   50:             "root_exists": root_exists,
+   50:             "subfolders_count": len(found_subs),
+   50:             "subfolders_expected": len(expected_subfolders),
+   50:             "subfolders": subfolder_status,
+   50:             "missing_subfolders": missing_subs,
+   50:             "extra_subfolders": extra_subs,
+  100:             "resolver_checks": {
+   50:                 "root_matches": resolver.get_episode_root(ep_code) == ep_root,
+   50:                 "root_str_matches": resolver.get_episode_root_str(ep_code) == str(ep_root),
+   50:                 "export_dir_matches": export_dir_match,
+   50:                 "case_insensitive_match": case_insensitive_match,
+   50:                 "normalized_id_match": normalized_check,
+                   },
+               }
+       
+    1:     all_passed = (
+    2:         total_episodes_verified == total_episodes_planned
+    1:         and total_subfolders_verified == total_subfolders_expected
+    1:         and total_missing_subfolders == 0
+           )
+       
+    1:     audit_report: Dict[str, Any] = {
+    1:         "success": all_passed,
+    1:         "season": 13,
+    1:         "total_episodes_planned": total_episodes_planned,
+    1:         "total_episodes_verified": total_episodes_verified,
+    1:         "total_subfolders_expected": total_subfolders_expected,
+    1:         "total_subfolders_verified": total_subfolders_verified,
+    1:         "missing_subfolders_count": total_missing_subfolders,
+    1:         "audit_timestamp": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+    1:         "standard_subfolders": list(expected_subfolders),
+    1:         "episodes": episodes_data,
+           }
+       
+           # Write audit JSON manifest
+    1:     AUDIT_JSON_PATH.parent.mkdir(parents=True, exist_ok=True)
+    2:     with open(AUDIT_JSON_PATH, "w", encoding="utf-8") as f:
+    1:         json.dump(audit_report, f, indent=2, ensure_ascii=False)
+       
+    1:     print(f"[+] Audit report written to: {AUDIT_JSON_PATH}")
+    1:     print(f"    - Total Episodes Planned: {total_episodes_planned}")
+    1:     print(f"    - Total Episodes Verified: {total_episodes_verified}")
+    1:     print(f"    - Total Subfolders Expected: {total_subfolders_expected}")
+    1:     print(f"    - Total Subfolders Verified: {total_subfolders_verified}")
+    1:     print(f"    - Missing Subfolders: {total_missing_subfolders}")
+    1:     print(f"    - Verification Status: {'ALL PASSED' if all_passed else 'FAILURES DETECTED'}")
+       
+    1:     return audit_report
+       
+       
+    1: if __name__ == "__main__":
+    1:     report = scaffold_and_audit_s13()
+    1:     if not report.get("success"):
+               sys.exit(1)
+    1:     sys.exit(0)

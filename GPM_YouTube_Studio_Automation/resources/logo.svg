@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="28" y1="28" x2="228" y2="228" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="ytGrad" x1="56" y1="76" x2="200" y2="184" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EF4444"/>
+      <stop offset="100%" stop-color="#B91C1C"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="140" y1="40" x2="224" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="100%" stop-color="#EAB308"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 10% Safe Margin Rounded Container (28..228) -->
+  <rect x="28" y="28" width="200" height="200" rx="42" fill="url(#bgGrad)" stroke="#38BDF8" stroke-width="5"/>
+
+  <!-- GPM Browser Window Top Bar Dots -->
+  <circle cx="58" cy="54" r="5.5" fill="#EF4444"/>
+  <circle cx="76" cy="54" r="5.5" fill="#FACC15"/>
+  <circle cx="94" cy="54" r="5.5" fill="#22C55E"/>
+  <line x1="40" y1="70" x2="216" y2="70" stroke="#334155" stroke-width="3"/>
+
+  <!-- YouTube Studio Play Badge -->
+  <rect x="58" y="92" width="140" height="96" rx="24" fill="url(#ytGrad)" stroke="#FCA5A5" stroke-width="2.5"/>
+  <polygon points="114,118 114,162 154,140" fill="#FFFFFF"/>
+
+  <!-- Gold SEO Rising Spark / Badge -->
+  <path d="M156 88 L182 62 L196 76 L218 50" stroke="url(#goldGrad)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="222,46 222,68 202,50" fill="url(#goldGrad)"/>
+
+  <!-- CDP Automation Pulse Ring -->
+  <circle cx="192" cy="186" r="18" fill="#0EA5E9" stroke="#E0F2FE" stroke-width="3"/>
+  <path d="M185 186 L190 191 L200 180" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

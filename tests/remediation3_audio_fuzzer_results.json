@@ -1,0 +1,754 @@
+{
+  "total_deliverables": 20,
+  "passed": 20,
+  "failed": 0,
+  "verdict": "APPROVE",
+  "results": {
+    "Paula_Zahn_Tail_S28E01": {
+      "episode": "Paula_Zahn_Tail_S28E01",
+      "video_path": "d:\\True_Crime_Documentary_Full_Package\\output_paula_zahn_tail\\Paula_Zahn_Tail_S28E01.mp4",
+      "file_size_bytes": 897958708,
+      "passed": true,
+      "violations": [],
+      "duration_sec": 2313.94,
+      "sample_rate": 48000,
+      "channels": 2,
+      "codec_name": "aac",
+      "astats": {
+        "dc_offset_overall": -4.6e-05,
+        "dc_offset_ch1": -4.6e-05,
+        "dc_offset_ch2": -3.3e-05,
+        "min_level": -0.815733,
+        "max_level": 0.828524,
+        "peak_level_dbfs": -1.633899,
+        "rms_level_dbfs": -17.218974,
+        "flat_factor": 0.0,
+        "entropy": 0.847157,
+        "num_samples": 111069184,
+        "num_nans": 0,
+        "num_infs": 0,
+        "num_denormals": 0
+      },
+      "ebur128": {
+        "integrated_loudness_lufs": -14.5,
+        "true_peak_dbtp": -1.6,
+        "loudness_range_lu": 4.5
+      },
+      "silence_analysis": {
+        "event_count": 0,
+        "max_silence_duration_sec": 0.0,
+        "events": []
+      }
+    },
+    "Paula_Zahn_Tail_S28E04": {
+      "episode": "Paula_Zahn_Tail_S28E04",
+      "video_path": "d:\\True_Crime_Documentary_Full_Package\\output_paula_zahn_tail\\Paula_Zahn_Tail_S28E04.mp4",
+      "file_size_bytes": 922828507,
+      "passed": true,
+      "violations": [],
+      "duration_sec": 2378.37,
+      "sample_rate": 48000,
+      "channels": 2,
+      "codec_name": "aac",
+      "astats": {
+        "dc_offset_overall": -6.3e-05,
+        "dc_offset_ch1": -6.3e-05,
+        "dc_offset_ch2": -6.2e-05,
+        "min_level": -0.813926,
+        "max_level": 0.817047,
+        "peak_level_dbfs": -1.755062,
+        "rms_level_dbfs": -17.32403,
+        "flat_factor": 0.0,
+        "entropy": 0.846421,
+        "num_samples": 114162688,
+        "num_nans": 0,
+        "num_infs": 0,
+        "num_denormals": 0
+      },
+      "ebur128": {
+        "integrated_loudness_lufs": -14.5,
+        "true_peak_dbtp": -1.8,
+        "loudness_range_lu": 4.2
+      },
+      "silence_analysis": {
+        "event_count": 0,
+        "max_silence_duration_sec": 0.0,
+        "events": []
+      }
+    },
+    "Paula_Zahn_Tail_S28E03": {
+      "episode": "Paula_Zahn_Tail_S28E03",
+      "video_path": "d:\\True_Crime_Documentary_Full_Package\\output_paula_zahn_tail\\Paula_Zahn_Tail_S28E03.mp4",
+      "file_size_bytes": 921100853,
+      "passed": true,
+      "violations": [],
+      "duration_sec": 2372.66,
+      "sample_rate": 48000,
+      "channels": 2,
+      "codec_name": "aac",
+      "astats": {
+        "dc_offset_overall": -5.3e-05,
+        "dc_offset_ch1": -5.3e-05,
+        "dc_offset_ch2": -5.1e-05,
+        "min_level": -0.834999,
+        "max_level": 0.830926,
+        "peak_level_dbfs": -1.566278,
+        "rms_level_dbfs": -17.249804,
+        "flat_factor": 0.0,
+        "entropy": 0.848782,
+        "num_samples": 113888256,
+        "num_nans": 0,
+        "num_infs": 0,
+        "num_denormals": 0
+      },
+      "ebur128": {
+        "integrated_loudness_lufs": -14.6,
+        "true_peak_dbtp": -1.5,
+        "loudness_range_lu": 4.1
+      },
+      "silence_analysis": {
+        "event_count": 0,
+        "max_silence_duration_sec": 0.0,
+        "events": []
+      }
+    },
+    "Paula_Zahn_Tail_S28E02": {
+      "episode": "Paula_Zahn_Tail_S28E02",
+      "video_path": "d:\\True_Crime_Documentary_Full_Package\\output_paula_zahn_tail\\Paula_Zahn_Tail_S28E02.mp4",
+      "file_size_bytes": 933596891,
+      "passed": true,
+      "violations": [],
+      "duration_sec": 2407.1,
+      "sample_rate": 48000,
+      "channels": 2,
+      "codec_name": "aac",
+      "astats": {
+        "dc_offset_overall": -5.1e-05,
+        "dc_offset_ch1": -5.1e-05,
+        "dc_offset_ch2": -4e-05,
+        "min_level": -0.822254,
+        "max_level": 0.819912,
+        "peak_level_dbfs": -1.699882,
+        "rms_level_dbfs": -17.082736,
+        "flat_factor": 0.0,
+        "entropy": 0.85512,
+        "num_samples": 115540992,
+        "num_nans": 0,
+        "num_infs": 0,
+        "num_denormals": 0
+      },
+      "ebur128": {
+        "integrated_loudness_lufs": -14.5,
+        "true_peak_dbtp": -1.6,
+        "loudness_range_lu": 3.9
+      },
+      "silence_analysis": {
+        "event_count": 0,
+        "max_silence_duration_sec": 0.0,
+        "events": []
+      }
+    },
+    "Paula_Zahn_Tail_S28E05": {
+      "episode": "Paula_Zahn_Tail_S28E05",
+      "video_path": "d:\\True_Crime_Documentary_Full_Package\\output_paula_zahn_tail\\Paula_Zahn_Tail_S28E05.mp4",
+      "file_size_bytes": 925976720,
+      "passed": true,
+      "violations": [],
+      "duration_sec": 2385.7,
+      "sample_rate": 48000,
+      "channels": 2,
+      "codec_name": "aac",
+      "astats": {
+        "dc_offset_overall": -3.1e-05,
+        "dc_offset_ch1": -3e-05,
+        "dc_offset_ch2": -3.1e-05,
+        "min_level": -0.823295,
+        "max_level": 0.811432,
+        "peak_level_dbfs": -1.688894,
+        "rms_level_dbfs": -17.119987,
+        "flat_factor": 0.0,
+        "entropy": 0.852159,
+        "num_samples": 114513920,
+        "num_nans": 0,
+        "num_infs": 0,
+        "num_denormals": 0
+      },
+      "ebur128": {
+        "integrated_loudness_lufs": -14.5,
+        "true_peak_dbtp": -1.7,
+        "loudness_range_lu": 3.9
+      },
+      "silence_analysis": {
+        "event_count": 0,
+        "max_silence_duration_sec": 0.0,
+        "events": []
+      }
+    },
+    "Paula_Zahn_Tail_S28E06": {
+      "episode": "Paula_Zahn_Tail_S28E06",
+      "video_path": "d:\\True_Crime_Documentary_Full_Package\\output_paula_zahn_tail\\Paula_Zahn_Tail_S28E06.mp4",
+      "file_size_bytes": 920342825,
+      "passed": true,
+      "violations": [],
+      "duration_sec": 2371.55,
+      "sample_rate": 48000,
+      "channels": 2,
+      "codec_name": "aac",
+      "astats": {
+        "dc_offset_overall": -6.6e-05,
+        "dc_offset_ch1": -6e-05,
+        "dc_offset_ch2": -6.6e-05,
+        "min_level": -0.819656,
+        "max_level": 0.815133,
+        "peak_level_dbfs": -1.727366,
+        "rms_level_dbfs": -17.247974,
+        "flat_factor": 0.0,
+        "entropy": 0.848469,
+        "num_samples": 113835008,
+        "num_nans": 0,
+        "num_infs": 0,
+        "num_denormals": 0
+      },
+      "ebur128": {
+        "integrated_loudness_lufs": -14.5,
+        "true_peak_dbtp": -1.7,
+        "loudness_range_lu": 4.7
+      },
+      "silence_analysis": {
+        "event_count": 0,
+        "max_silence_duration_sec": 0.0,
+        "events": []
+      }
+    },
+    "Paula_Zahn_Tail_S28E08": {
+      "episode": "Paula_Zahn_Tail_S28E08",
+      "video_path": "d:\\True_Crime_Documentary_Full_Package\\output_paula_zahn_tail\\Paula_Zahn_Tail_S28E08.mp4",
+      "file_size_bytes": 929335585,
+      "passed": true,
+      "violations": [],
+      "duration_sec": 2394.46,
+      "sample_rate": 48000,
+      "channels": 2,
+      "codec_name": "aac",
+      "astats": {
+        "dc_offset_overall": -5.2e-05,
+        "dc_offset_ch1": -5.2e-05,
+        "dc_offset_ch2": -5.2e-05,
+        "min_level": -0.824134,
+        "max_level": 0.82494,
+        "peak_level_dbfs": -1.671552,
+        "rms_level_dbfs": -17.437483,
+        "flat_factor": 0.0,
+        "entropy": 0.841691,
+        "num_samples": 114934784,
+        "num_nans": 0,
+        "num_infs": 0,
+        "num_denormals": 0
+      },
+      "ebur128": {
+        "integrated_loudness_lufs": -14.5,
+        "true_peak_dbtp": -1.6,
+        "loudness_range_lu": 5.1
+      },
+      "silence_analysis": {
+        "event_count": 0,
+        "max_silence_duration_sec": 0.0,
+        "events": []
+      }
+    },
+    "Paula_Zahn_Tail_S28E07": {
+      "episode": "Paula_Zahn_Tail_S28E07",
+      "video_path": "d:\\True_Crime_Documentary_Full_Package\\output_paula_zahn_tail\\Paula_Zahn_Tail_S28E07.mp4",
+      "file_size_bytes": 931352440,
+      "passed": true,
+      "violations": [],
+      "duration_sec": 2397.06,
+      "sample_rate": 48000,
+      "channels": 2,
+      "codec_name": "aac",
+      "astats": {
+        "dc_offset_overall": -3.8e-05,
+        "dc_offset_ch1": -3.8e-05,
+        "dc_offset_ch2": -3.7e-05,
+        "min_level": -0.819755,
+        "max_level": 0.818516,
+        "peak_level_dbfs": -1.726323,
+        "rms_level_dbfs": -17.103813,
+        "flat_factor": 0.0,
+        "entropy": 0.851591,
+        "num_samples": 115059712,
+        "num_nans": 0,
+        "num_infs": 0,
+        "num_denormals": 0
+      },
+      "ebur128": {
+        "integrated_loudness_lufs": -14.5,
+        "true_peak_dbtp": -1.7,
+        "loudness_range_lu": 4.4
+      },
+      "silence_analysis": {
+        "event_count": 0,
+        "max_silence_duration_sec": 0.0,
+        "events": []
+      }
+    },
+    "Paula_Zahn_Tail_S29E03": {
+      "episode": "Paula_Zahn_Tail_S29E03",
+      "video_path": "d:\\True_Crime_Documentary_Full_Package\\output_paula_zahn_tail\\Paula_Zahn_Tail_S29E03.mp4",
+      "file_size_bytes": 929707165,
+      "passed": true,
+      "violations": [],
+      "duration_sec": 2394.38,
+      "sample_rate": 48000,
+      "channels": 2,
+      "codec_name": "aac",
+      "astats": {
+        "dc_offset_overall": 6e-06,
+        "dc_offset_ch1": 3e-06,
+        "dc_offset_ch2": 6e-06,
+        "min_level": -0.771418,
+        "max_level": 0.759731,
+        "peak_level_dbfs": -2.254203,
+        "rms_level_dbfs": -17.393622,
+        "flat_factor": 0.0,
+        "entropy": 0.847129,
+        "num_samples": 114930688,
+        "num_nans": 0,
+        "num_infs": 0,
+        "num_denormals": 0
+      },
+      "ebur128": {
+        "integrated_loudness_lufs": -14.6,
+        "true_peak_dbtp": -2.1,
+        "loudness_range_lu": 4.4
+      },
+      "silence_analysis": {
+        "event_count": 0,
+        "max_silence_duration_sec": 0.0,
+        "events": []
+      }
+    },
+    "Paula_Zahn_Tail_S29E01": {
+      "episode": "Paula_Zahn_Tail_S29E01",
+      "video_path": "d:\\True_Crime_Documentary_Full_Package\\output_paula_zahn_tail\\Paula_Zahn_Tail_S29E01.mp4",
+      "file_size_bytes": 919390987,
+      "passed": true,
+      "violations": [],
+      "duration_sec": 2367.63,
+      "sample_rate": 48000,
+      "channels": 2,
+      "codec_name": "aac",
+      "astats": {
+        "dc_offset_overall": 2.9e-05,
+        "dc_offset_ch1": 2.7e-05,
+        "dc_offset_ch2": 2.9e-05,
+        "min_level": -0.812272,
+        "max_level": 0.831744,
+        "peak_level_dbfs": -1.600204,
+        "rms_level_dbfs": -17.453815,
+        "flat_factor": 0.0,
+        "entropy": 0.844656,
+        "num_samples": 113646592,
+        "num_nans": 0,
+        "num_infs": 0,
+        "num_denormals": 0
+      },
+      "ebur128": {
+        "integrated_loudness_lufs": -14.5,
+        "true_peak_dbtp": -1.5,
+        "loudness_range_lu": 4.6
+      },
+      "silence_analysis": {
+        "event_count": 0,
+        "max_silence_duration_sec": 0.0,
+        "events": []
+      }
+    },
+    "Paula_Zahn_Tail_S29E02": {
+      "episode": "Paula_Zahn_Tail_S29E02",
+      "video_path": "d:\\True_Crime_Documentary_Full_Package\\output_paula_zahn_tail\\Paula_Zahn_Tail_S29E02.mp4",
+      "file_size_bytes": 925621208,
+      "passed": true,
+      "violations": [],
+      "duration_sec": 2383.76,
+      "sample_rate": 48000,
+      "channels": 2,
+      "codec_name": "aac",
+      "astats": {
+        "dc_offset_overall": 1e-05,
+        "dc_offset_ch1": 9e-06,
+        "dc_offset_ch2": 1e-05,
+        "min_level": -0.831025,
+        "max_level": 0.835624,
+        "peak_level_dbfs": -1.559783,
+        "rms_level_dbfs": -17.539877,
+        "flat_factor": 0.0,
+        "entropy": 0.841512,
+        "num_samples": 114420736,
+        "num_nans": 0,
+        "num_infs": 0,
+        "num_denormals": 0
+      },
+      "ebur128": {
+        "integrated_loudness_lufs": -14.5,
+        "true_peak_dbtp": -1.5,
+        "loudness_range_lu": 4.6
+      },
+      "silence_analysis": {
+        "event_count": 0,
+        "max_silence_duration_sec": 0.0,
+        "events": []
+      }
+    },
+    "Paula_Zahn_Tail_S28E09": {
+      "episode": "Paula_Zahn_Tail_S28E09",
+      "video_path": "d:\\True_Crime_Documentary_Full_Package\\output_paula_zahn_tail\\Paula_Zahn_Tail_S28E09.mp4",
+      "file_size_bytes": 931482114,
+      "passed": true,
+      "violations": [],
+      "duration_sec": 2397.81,
+      "sample_rate": 48000,
+      "channels": 2,
+      "codec_name": "aac",
+      "astats": {
+        "dc_offset_overall": -2.2e-05,
+        "dc_offset_ch1": -2.2e-05,
+        "dc_offset_ch2": -1.5e-05,
+        "min_level": -0.755588,
+        "max_level": 0.76339,
+        "peak_level_dbfs": -2.345071,
+        "rms_level_dbfs": -17.180239,
+        "flat_factor": 0.0,
+        "entropy": 0.849841,
+        "num_samples": 115095552,
+        "num_nans": 0,
+        "num_infs": 0,
+        "num_denormals": 0
+      },
+      "ebur128": {
+        "integrated_loudness_lufs": -14.5,
+        "true_peak_dbtp": -2.3,
+        "loudness_range_lu": 4.0
+      },
+      "silence_analysis": {
+        "event_count": 0,
+        "max_silence_duration_sec": 0.0,
+        "events": []
+      }
+    },
+    "Paula_Zahn_Tail_S29E04": {
+      "episode": "Paula_Zahn_Tail_S29E04",
+      "video_path": "d:\\True_Crime_Documentary_Full_Package\\output_paula_zahn_tail\\Paula_Zahn_Tail_S29E04.mp4",
+      "file_size_bytes": 922731190,
+      "passed": true,
+      "violations": [],
+      "duration_sec": 2376.78,
+      "sample_rate": 48000,
+      "channels": 2,
+      "codec_name": "aac",
+      "astats": {
+        "dc_offset_overall": 1.4e-05,
+        "dc_offset_ch1": 9e-06,
+        "dc_offset_ch2": 1.4e-05,
+        "min_level": -0.817773,
+        "max_level": 0.824064,
+        "peak_level_dbfs": -1.680784,
+        "rms_level_dbfs": -17.044338,
+        "flat_factor": 0.0,
+        "entropy": 0.854792,
+        "num_samples": 114085888,
+        "num_nans": 0,
+        "num_infs": 0,
+        "num_denormals": 0
+      },
+      "ebur128": {
+        "integrated_loudness_lufs": -14.5,
+        "true_peak_dbtp": -1.6,
+        "loudness_range_lu": 3.7
+      },
+      "silence_analysis": {
+        "event_count": 0,
+        "max_silence_duration_sec": 0.0,
+        "events": []
+      }
+    },
+    "Paula_Zahn_Tail_S29E05": {
+      "episode": "Paula_Zahn_Tail_S29E05",
+      "video_path": "d:\\True_Crime_Documentary_Full_Package\\output_paula_zahn_tail\\Paula_Zahn_Tail_S29E05.mp4",
+      "file_size_bytes": 926431745,
+      "passed": true,
+      "violations": [],
+      "duration_sec": 2385.57,
+      "sample_rate": 48000,
+      "channels": 2,
+      "codec_name": "aac",
+      "astats": {
+        "dc_offset_overall": -3.6e-05,
+        "dc_offset_ch1": -3.6e-05,
+        "dc_offset_ch2": -2.9e-05,
+        "min_level": -0.817001,
+        "max_level": 0.818489,
+        "peak_level_dbfs": -1.739738,
+        "rms_level_dbfs": -17.132936,
+        "flat_factor": 0.0,
+        "entropy": 0.851869,
+        "num_samples": 114507776,
+        "num_nans": 0,
+        "num_infs": 0,
+        "num_denormals": 0
+      },
+      "ebur128": {
+        "integrated_loudness_lufs": -14.5,
+        "true_peak_dbtp": -1.7,
+        "loudness_range_lu": 4.7
+      },
+      "silence_analysis": {
+        "event_count": 0,
+        "max_silence_duration_sec": 0.0,
+        "events": []
+      }
+    },
+    "Paula_Zahn_Tail_S29E07": {
+      "episode": "Paula_Zahn_Tail_S29E07",
+      "video_path": "d:\\True_Crime_Documentary_Full_Package\\output_paula_zahn_tail\\Paula_Zahn_Tail_S29E07.mp4",
+      "file_size_bytes": 931718662,
+      "passed": true,
+      "violations": [],
+      "duration_sec": 2397.07,
+      "sample_rate": 48000,
+      "channels": 2,
+      "codec_name": "aac",
+      "astats": {
+        "dc_offset_overall": 1.5e-05,
+        "dc_offset_ch1": 1.4e-05,
+        "dc_offset_ch2": 1.5e-05,
+        "min_level": -0.814586,
+        "max_level": 0.819965,
+        "peak_level_dbfs": -1.724095,
+        "rms_level_dbfs": -17.099794,
+        "flat_factor": 0.0,
+        "entropy": 0.853056,
+        "num_samples": 115059712,
+        "num_nans": 0,
+        "num_infs": 0,
+        "num_denormals": 0
+      },
+      "ebur128": {
+        "integrated_loudness_lufs": -14.5,
+        "true_peak_dbtp": -1.7,
+        "loudness_range_lu": 4.1
+      },
+      "silence_analysis": {
+        "event_count": 0,
+        "max_silence_duration_sec": 0.0,
+        "events": []
+      }
+    },
+    "Paula_Zahn_Tail_S29E06": {
+      "episode": "Paula_Zahn_Tail_S29E06",
+      "video_path": "d:\\True_Crime_Documentary_Full_Package\\output_paula_zahn_tail\\Paula_Zahn_Tail_S29E06.mp4",
+      "file_size_bytes": 930607607,
+      "passed": true,
+      "violations": [],
+      "duration_sec": 2394.55,
+      "sample_rate": 48000,
+      "channels": 2,
+      "codec_name": "aac",
+      "astats": {
+        "dc_offset_overall": 3e-06,
+        "dc_offset_ch1": 3e-06,
+        "dc_offset_ch2": 3e-06,
+        "min_level": -0.816661,
+        "max_level": 0.823122,
+        "peak_level_dbfs": -1.690719,
+        "rms_level_dbfs": -17.319023,
+        "flat_factor": 0.0,
+        "entropy": 0.847635,
+        "num_samples": 114938880,
+        "num_nans": 0,
+        "num_infs": 0,
+        "num_denormals": 0
+      },
+      "ebur128": {
+        "integrated_loudness_lufs": -14.5,
+        "true_peak_dbtp": -1.7,
+        "loudness_range_lu": 3.1
+      },
+      "silence_analysis": {
+        "event_count": 0,
+        "max_silence_duration_sec": 0.0,
+        "events": []
+      }
+    },
+    "Paula_Zahn_Tail_S29E09": {
+      "episode": "Paula_Zahn_Tail_S29E09",
+      "video_path": "d:\\True_Crime_Documentary_Full_Package\\output_paula_zahn_tail\\Paula_Zahn_Tail_S29E09.mp4",
+      "file_size_bytes": 935018732,
+      "passed": true,
+      "violations": [],
+      "duration_sec": 2412.15,
+      "sample_rate": 48000,
+      "channels": 2,
+      "codec_name": "aac",
+      "astats": {
+        "dc_offset_overall": -1.4e-05,
+        "dc_offset_ch1": -1.4e-05,
+        "dc_offset_ch2": -1.4e-05,
+        "min_level": -0.826397,
+        "max_level": 0.81782,
+        "peak_level_dbfs": -1.656227,
+        "rms_level_dbfs": -17.202473,
+        "flat_factor": 0.0,
+        "entropy": 0.847984,
+        "num_samples": 115783680,
+        "num_nans": 0,
+        "num_infs": 0,
+        "num_denormals": 0
+      },
+      "ebur128": {
+        "integrated_loudness_lufs": -14.5,
+        "true_peak_dbtp": -1.6,
+        "loudness_range_lu": 4.2
+      },
+      "silence_analysis": {
+        "event_count": 0,
+        "max_silence_duration_sec": 0.0,
+        "events": []
+      }
+    },
+    "Paula_Zahn_Tail_S29E08": {
+      "episode": "Paula_Zahn_Tail_S29E08",
+      "video_path": "d:\\True_Crime_Documentary_Full_Package\\output_paula_zahn_tail\\Paula_Zahn_Tail_S29E08.mp4",
+      "file_size_bytes": 928344083,
+      "passed": true,
+      "violations": [],
+      "duration_sec": 2388.73,
+      "sample_rate": 48000,
+      "channels": 2,
+      "codec_name": "aac",
+      "astats": {
+        "dc_offset_overall": 7e-06,
+        "dc_offset_ch1": 1e-06,
+        "dc_offset_ch2": 7e-06,
+        "min_level": -0.773702,
+        "max_level": 0.777592,
+        "peak_level_dbfs": -2.18496,
+        "rms_level_dbfs": -17.263682,
+        "flat_factor": 0.0,
+        "entropy": 0.849243,
+        "num_samples": 114659328,
+        "num_nans": 0,
+        "num_infs": 0,
+        "num_denormals": 0
+      },
+      "ebur128": {
+        "integrated_loudness_lufs": -14.6,
+        "true_peak_dbtp": -1.9,
+        "loudness_range_lu": 4.0
+      },
+      "silence_analysis": {
+        "event_count": 0,
+        "max_silence_duration_sec": 0.0,
+        "events": []
+      }
+    },
+    "Paula_Zahn_Tail_S29E10": {
+      "episode": "Paula_Zahn_Tail_S29E10",
+      "video_path": "d:\\True_Crime_Documentary_Full_Package\\output_paula_zahn_tail\\Paula_Zahn_Tail_S29E10.mp4",
+      "file_size_bytes": 932712641,
+      "passed": true,
+      "violations": [],
+      "duration_sec": 2404.77,
+      "sample_rate": 48000,
+      "channels": 2,
+      "codec_name": "aac",
+      "astats": {
+        "dc_offset_overall": -2.5e-05,
+        "dc_offset_ch1": -2.5e-05,
+        "dc_offset_ch2": -2.1e-05,
+        "min_level": -0.767305,
+        "max_level": 0.771041,
+        "peak_level_dbfs": -2.258448,
+        "rms_level_dbfs": -17.306196,
+        "flat_factor": 0.0,
+        "entropy": 0.850417,
+        "num_samples": 115429376,
+        "num_nans": 0,
+        "num_infs": 0,
+        "num_denormals": 0
+      },
+      "ebur128": {
+        "integrated_loudness_lufs": -14.6,
+        "true_peak_dbtp": -1.9,
+        "loudness_range_lu": 3.9
+      },
+      "silence_analysis": {
+        "event_count": 0,
+        "max_silence_duration_sec": 0.0,
+        "events": []
+      }
+    },
+    "Paula_Zahn_Tail_S29E11": {
+      "episode": "Paula_Zahn_Tail_S29E11",
+      "video_path": "d:\\True_Crime_Documentary_Full_Package\\output_paula_zahn_tail\\Paula_Zahn_Tail_S29E11.mp4",
+      "file_size_bytes": 905863533,
+      "passed": true,
+      "violations": [],
+      "duration_sec": 2333.05,
+      "sample_rate": 48000,
+      "channels": 2,
+      "codec_name": "aac",
+      "astats": {
+        "dc_offset_overall": 0.0,
+        "dc_offset_ch1": 0.0,
+        "dc_offset_ch2": 0.0,
+        "min_level": -0.817493,
+        "max_level": 0.808602,
+        "peak_level_dbfs": -1.750322,
+        "rms_level_dbfs": -17.428383,
+        "flat_factor": 0.0,
+        "entropy": 0.843383,
+        "num_samples": 111986688,
+        "num_nans": 0,
+        "num_infs": 0,
+        "num_denormals": 0
+      },
+      "ebur128": {
+        "integrated_loudness_lufs": -14.5,
+        "true_peak_dbtp": -1.7,
+        "loudness_range_lu": 4.5
+      },
+      "silence_analysis": {
+        "event_count": 0,
+        "max_silence_duration_sec": 0.0,
+        "events": []
+      }
+    }
+  },
+  "deep_pcm_stress": {
+    "Paula_Zahn_Tail_S29E03": {
+      "total_frames": 114930688,
+      "duration_sec": 2394.3893333333335,
+      "global_max_abs": 0.7714181542396545,
+      "global_max_dbfs": -2.2542028968164014,
+      "global_max_time_sec": 1644.8697916666667,
+      "clipped_samples_count": 0,
+      "exceeded_minus1db_count": 0,
+      "flat_top_runs": 0,
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    "Paula_Zahn_Tail_S29E08": {
+      "total_frames": 114659328,
+      "duration_sec": 2388.736,
+      "global_max_abs": 0.7775924205780029,
+      "global_max_dbfs": -2.1849596251436583,
+      "global_max_time_sec": 1028.2724791666667,
+      "clipped_samples_count": 0,
+      "exceeded_minus1db_count": 0,
+      "flat_top_runs": 0,
+      "nan_count": 0,
+      "inf_count": 0
+    }
+  }
+}

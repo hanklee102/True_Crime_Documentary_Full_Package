@@ -1,0 +1,36 @@
+{
+  "name": "forensic-files-remotion-studio",
+  "version": "1.0.0",
+  "description": "Remotion Video Editor & MCP/REST API Studio for True Crime Documentary (Forensic Files) controlled by Antigravity 2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "studio": "node -e \"import('./core_editor.mjs').then((m)=>m.ensureMediaApiRunning())\" && remotion studio src/index.ts --port 3000",
+    "studio:daemon": "node -e \"import('./core_editor.mjs').then((m)=>m.controlStudioAndApi({action:'start_all'})).then((r)=>console.log(JSON.stringify(r)))\"",
+    "studio:stop": "node -e \"import('./core_editor.mjs').then((m)=>m.controlStudioAndApi({action:'stop'})).then((r)=>console.log(JSON.stringify(r)))\"",
+    "render:ep1": "remotion render src/index.ts ForensicFiles-Ep1-Full21m out/ForensicFiles_Ep1_Full21m.mp4",
+    "render:replica": "remotion render src/index.ts ForensicFiles-Replica-360s out/ForensicFiles_Replica_360s.mp4",
+    "render:2hours": "remotion render src/index.ts ForensicFiles-Full-2Hours out/ForensicFiles_Full_2Hours.mp4",
+    "api": "node api_server.mjs",
+    "mcp": "node mcp_server.mjs",
+    "sync-timelines": "node scripts/sync_timelines.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "@remotion/bundler": "4.0.539",
+    "@remotion/cli": "4.0.539",
+    "@remotion/player": "4.0.539",
+    "@remotion/renderer": "4.0.539",
+    "@remotion/zod-types": "4.0.539",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.539",
+    "zod": "4.5.4"
+  },
+  "devDependencies": {
+    "@types/node": "22.13.4",
+    "@types/react": "18.3.18",
+    "@types/react-dom": "18.3.5",
+    "typescript": "5.7.3"
+  }
+}

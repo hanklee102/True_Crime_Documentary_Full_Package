@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>True Crime Production Observability</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header Bar -->
+  <header class="app-header">
+    <div class="brand">
+      <div class="brand-icon">TC</div>
+      <div class="brand-text">
+        <h1>True Crime Production Observability</h1>
+        <div class="subtext">Antigravity 2.0 Inspection Interfaces &amp; Generative UI</div>
+      </div>
+    </div>
+
+    <div class="header-controls">
+      <div class="select-wrapper">
+        <select id="episode-select" aria-label="Select Episode">
+          <option value="">Loading episodes...</option>
+        </select>
+        <span class="select-arrow">&#x25BC;</span>
+      </div>
+
+      <div id="global-status-badge" class="status-badge pass">
+        <span class="dot">&#x25CF;</span>
+        <span id="global-verdict-text">VERIFIED</span>
+      </div>
+
+      <div class="connection-indicator" title="Connected to 127.0.0.1 Daemon">
+        <span class="indicator-dot"></span>
+        <span>DAEMON LIVE</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Navigation Tabs -->
+  <nav class="tabs-nav" role="tablist">
+    <button class="tab-btn active" data-tab="tab-gates" role="tab" aria-selected="true">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      8-Gate Audit Verification
+    </button>
+    <button class="tab-btn" data-tab="tab-assets" role="tab" aria-selected="false">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+      Case Asset Browser
+    </button>
+    <button class="tab-btn" data-tab="tab-paula-zahn" role="tab" aria-selected="false">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      Paula Zahn Virgin Pool &amp; Cooldown Ledger
+    </button>
+  </nav>
+
+  <!-- Main Content Area -->
+  <main class="main-content">
+    <!-- TAB 1: 8-Gate Audit Verification Interface (Component A) -->
+    <section id="tab-gates" class="tab-panel active" role="tabpanel">
+      <!-- Summary Banner -->
+      <div id="audit-summary-banner" class="summary-banner pass">
+        <div>
+          <h2 id="summary-banner-title">S14E01 Adversarial Audit: PASS</h2>
+          <p id="summary-banner-subtitle" class="subtext" style="color: var(--muted-foreground); font-size: 12px; margin-top: 2px;">
+            Draft: Forensic_Files_S14E01_Purebread_V4_Full16x9 &bull; Binary Veto: False
+          </p>
+        </div>
+        <div>
+          <span id="summary-timestamp" style="font-size: 12px; font-family: var(--font-mono); color: var(--muted-foreground);">2026-11-04T08:55:03Z</span>
+        </div>
+      </div>
+
+      <!-- 8 Production Gates Grid -->
+      <div id="gates-container" class="gates-grid">
+        <!-- Rendered dynamically by app.js -->
+      </div>
+
+      <!-- Remediation Tickets & Action Center -->
+      <div class="card-panel">
+        <h3 style="font-size: 15px; margin-bottom: 12px; display: flex; align-items: center; gap: 8px;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          Remediation Tickets &amp; Subagent Action Dispatcher
+        </h3>
+        <div id="tickets-container">
+          <p style="color: var(--muted-foreground); font-size: 13px;">No active remediation tickets for this episode.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: Multi-Category Case Asset Browser (Component B) -->
+    <section id="tab-assets" class="tab-panel" role="tabpanel">
+      <!-- Filter Chips -->
+      <div class="filter-bar" id="asset-filter-bar">
+        <button class="filter-chip active" data-filter="all">All Assets <span class="chip-count" id="count-all">0</span></button>
+        <button class="filter-chip" data-filter="nan_nhan">Victims (nan_nhan) <span class="chip-count" id="count-nan_nhan">0</span></button>
+        <button class="filter-chip" data-filter="hung_thu">Suspects (hung_thu) <span class="chip-count" id="count-hung_thu">0</span></button>
+        <button class="filter-chip" data-filter="boi_canh">Crime Scene (boi_canh) <span class="chip-count" id="count-boi_canh">0</span></button>
+        <button class="filter-chip" data-filter="chung_cu_phap_y">Forensic Exhibits (chung_cu) <span class="chip-count" id="count-chung_cu_phap_y">0</span></button>
+        <button class="filter-chip" data-filter="nhan_chung_dieu_tra">Witnesses &amp; Judges <span class="chip-count" id="count-nhan_chung_dieu_tra">0</span></button>
+        <button class="filter-chip" data-filter="cold_open">Cold Open Videos <span class="chip-count" id="count-cold_open">0</span></button>
+        <button class="filter-chip" data-filter="thumbnail">3-Badge Thumbnail</button>
+      </div>
+
+      <!-- Cold Open Video Player Section (When Cold Open Selected) -->
+      <div id="video-player-section" class="video-inspector-card" style="display: none;">
+        <h3 style="font-size: 14px; margin-bottom: 12px; display: flex; align-items: center; gap: 8px;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+          Cold Open Video Range Scrubber (HTTP 206 Sub-10ms Streaming)
+        </h3>
+        <div class="video-player-container">
+          <video id="cold-open-video" controls preload="metadata"></video>
+        </div>
+        <div id="video-meta-bar" style="font-size: 12px; color: var(--muted-foreground); display: flex; gap: 16px;">
+          <span id="video-filename">No video selected</span>
+          <span id="video-duration">Duration: --</span>
+          <span id="video-status" style="color: var(--success-text);">Compliant Hold: &gt;= 2.45s</span>
+        </div>
+      </div>
+
+      <!-- 3-Badge Thumbnail Inspector Section -->
+      <div id="thumb-inspector-section" class="card-panel" style="display: none;">
+        <h3 style="font-size: 15px; margin-bottom: 16px; display: flex; align-items: center; gap: 8px;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><path d="M7 7h.01"/><path d="M17 7h.01"/><path d="M7 17h.01"/><path d="M17 17h.01"/></svg>
+          @AmericanMonster-h7y 1280x720 3-Badge Thumbnail Layer Breakdown
+        </h3>
+        <div class="thumb-inspector-layout">
+          <div class="thumb-preview-box">
+            <img id="thumb-preview-img" src="" alt="3-Badge Thumbnail Preview">
+          </div>
+          <div class="layer-toggle-list" id="thumbnail-layers-container">
+            <!-- Rendered by app.js -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Dynamic Asset Grid -->
+      <div id="asset-grid-container" class="asset-grid">
+        <!-- Rendered dynamically by app.js -->
+      </div>
+    </section>
+
+    <!-- TAB 3: Paula Zahn Virgin Pool & Cooldown Ledger Tracker (Component C) -->
+    <section id="tab-paula-zahn" class="tab-panel" role="tabpanel">
+      <!-- KPI Metric Row -->
+      <div class="kpi-row">
+        <div class="kpi-card">
+          <span class="kpi-label">Total Broadcast Pool</span>
+          <span class="kpi-val" id="kpi-total-pool">40</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Virgin Pool Available</span>
+          <span class="kpi-val highlight" id="kpi-virgin-pool">20</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Locked Unordered Pairs</span>
+          <span class="kpi-val" id="kpi-locked-pairs">21</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Active Cooldowns (&lt; 3 builds)</span>
+          <span class="kpi-val" id="kpi-active-cooldowns" style="color: var(--warning-text);">0</span>
+        </div>
+      </div>
+
+      <!-- Locked Permutations Info Box -->
+      <div class="card-panel" style="margin-bottom: 24px;">
+        <h4 style="font-size: 13px; margin-bottom: 8px; color: var(--muted-foreground); text-transform: uppercase;">Anti-Repeat Permutation Rule</h4>
+        <p style="font-size: 12px; color: var(--foreground); line-height: 1.5;">
+          Enforcing Tier 1 Virgin Pool Priority and Tier 2 Unordered Pair Permutation Fallback with strict <strong>{A, B} == {B, A}</strong> ban.
+          Once an episode pair is allocated in a marathon build, both directional orders are permanently locked.
+        </p>
+      </div>
+
+      <!-- 40-Episode Catalog Table -->
+      <div class="table-responsive">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Episode Code</th>
+              <th>Episode Title</th>
+              <th>Resolution</th>
+              <th>Duration</th>
+              <th>Usage Count</th>
+              <th>Pool Status</th>
+              <th>Cooldown Status</th>
+              <th>Tail Compliance (EBU / Whisper)</th>
+            </tr>
+          </thead>
+          <tbody id="paula-zahn-tbody">
+            <!-- Rendered dynamically by app.js -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <!-- Photo Lightbox Modal -->
+  <div id="lightbox-modal" class="modal-overlay" onclick="closeLightbox(event)">
+    <div class="modal-content">
+      <button class="modal-close-btn" onclick="closeLightbox()">&times;</button>
+      <img id="lightbox-img" src="" alt="Enlarged Case Photo">
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
